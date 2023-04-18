@@ -4,11 +4,13 @@ These code style guidelines are intended to enforce TimeBom's source code's read
 
 ## Miscellaneous information
 
-This document can be abbreviated to "the CSGs" if needed.
+> This document can be abbreviated to "the CSGs" if needed.
 
-Pull requests are required to use these guidelines.
+> Pull requests are required to use these guidelines.
 
 ## Style guide
+
+> NOTE: The information presented uses C++ in examples, but the same applies to Rust. Mostly.
 
 ### Miscellaneous but important style guidelines
 

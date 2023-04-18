@@ -1,5 +1,3 @@
-# TimeBom code style guidelines
-
 ## Overview
 
 These code style guidelines are intended to enforce TimeBom's source code's readability, maintainability, and debug-ability wherever possible.
